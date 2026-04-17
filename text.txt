@@ -1,0 +1,3 @@
+Hello from node.js
+ I am a full-stack software developer 
+ I work with an American company that pays me $150000 annually
